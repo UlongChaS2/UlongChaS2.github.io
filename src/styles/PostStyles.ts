@@ -449,6 +449,15 @@ export const PostContent = styled.div`
     margin: 48px 0;
   }
 
+  /* 스크린샷은 원래 크기보다 키우지 않는다 — 늘리면 흐려진다 */
+  img[src$='.png'],
+  img[src$='.jpg'] {
+    display: block;
+    width: auto;
+    max-width: 100%;
+    margin: 32px auto;
+  }
+
   /* 흐름 SVG를 나란히 — 좁은 화면에서는 세로로 풀어준다 */
   .flow-row {
     display: flex;
