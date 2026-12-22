@@ -23,6 +23,8 @@ const visibleStudySlugs = new Set([
   '/event-propagation-capture-bubble/',
   '/raf-throttle-high-frequency-events/',
   '/stack-queue-hash-from-scratch/',
+  '/fcm-web-push-1-firebase-token/',
+  '/fcm-web-push-2-foreground-background/',
 ]);
 
 const StudyPage: React.FC<StudyPageProps> = ({ data }) => (
