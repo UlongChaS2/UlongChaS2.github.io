@@ -16,6 +16,7 @@ import {
   ArrowRightSm,
   ArrowUturnSm,
   FolderIcon,
+  BellIcon,
 } from './primitives';
 
 // ============================================================
@@ -809,6 +810,64 @@ export const AhoCorasickMultiKeywordMatching: React.FC = () => (
         <Bar w={26} tone="accent" />
         <Bar w={40} tone="soft" />
         <Bar w={22} tone="accent" />
+      </HStack>
+    </VStack>
+  </Surface>
+);
+
+/** FCM 웹 푸시 (1) — 알림 허용 후 토큰 발급 */
+export const FcmWebPush1FirebaseToken: React.FC = () => (
+  <Surface>
+    <VStack gap={8} pad="12px 14px">
+      <HStack>
+        <span style={{ color: 'var(--card-accent-ink)', display: 'inline-flex' }}>
+          <BellIcon size={16} />
+        </span>
+        <Bar w={56} tone="soft" />
+        <Badge filled>
+          <IconCheck size={9} strokeWidth={3} />
+        </Badge>
+      </HStack>
+      <HStack>
+        <Chip filled>
+          <Mono>token</Mono>
+        </Chip>
+        <span style={{ color: 'var(--card-accent-ink)', display: 'inline-flex' }}>
+          <ArrowRightSm size={10} />
+        </span>
+        <Bar w={48} tone="accent" />
+      </HStack>
+    </VStack>
+  </Surface>
+);
+
+/** FCM 웹 푸시 (2) — 화면을 볼 때와 아닐 때 두 갈래 */
+export const FcmWebPush2ForegroundBackground: React.FC = () => (
+  <Surface>
+    <VStack gap={8} pad="12px 14px">
+      <HStack>
+        <Chip>
+          <Mono>page</Mono>
+        </Chip>
+        <span style={{ color: 'var(--card-accent-ink)', display: 'inline-flex' }}>
+          <ArrowRightSm size={10} />
+        </span>
+        <span style={{ color: 'var(--card-accent-ink)', display: 'inline-flex' }}>
+          <BellIcon size={14} />
+        </span>
+        <Bar w={34} tone="soft" />
+      </HStack>
+      <HStack>
+        <Chip filled>
+          <Mono>sw</Mono>
+        </Chip>
+        <span style={{ color: 'var(--card-accent-ink)', display: 'inline-flex' }}>
+          <ArrowRightSm size={10} />
+        </span>
+        <span style={{ color: 'var(--card-accent-ink)', display: 'inline-flex' }}>
+          <BellIcon size={14} />
+        </span>
+        <Bar w={34} tone="accent" />
       </HStack>
     </VStack>
   </Surface>

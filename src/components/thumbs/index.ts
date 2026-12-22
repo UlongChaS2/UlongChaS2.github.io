@@ -18,6 +18,8 @@ export const THUMB_REGISTRY: Record<string, React.FC> = {
   'claude-code-korean-language-rule': study.ClaudeKoreanLanguageRule,
   'event-propagation-capture-bubble': study.EventPropagationCaptureBubble,
   'extracting-common-logic': study.ExtractingCommonLogic,
+  'fcm-web-push-1-firebase-token': study.FcmWebPush1FirebaseToken,
+  'fcm-web-push-2-foreground-background': study.FcmWebPush2ForegroundBackground,
   'file-transfer-protocols': study.FileTransferProtocols,
   'idempotency-key-uuid': study.IdempotencyKeyUuid,
   'jpa-entity-value-object': study.JpaEntityValueObject,

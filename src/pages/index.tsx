@@ -43,6 +43,8 @@ const visiblePostSlugs = new Set([
   '/dns-reverse-proxy-domain-access/',
   '/aho-corasick-multi-keyword-matching/',
   '/claude-code-korean-language-rule/',
+  '/fcm-web-push-1-firebase-token/',
+  '/fcm-web-push-2-foreground-background/',
 ]);
 
 const PageInner = styled.div`
